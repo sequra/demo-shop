@@ -20,6 +20,7 @@ export class SeQuraAddressSummary extends LitElement {
       content: html`
         <div class="address-summary-name">${addr.firstName} ${addr.lastName}</div>
         <div class="address-summary-detail">${addr.email}</div>
+        ${addr.nin.trim() ? html`<div class="address-summary-detail">${this.i18n.t('address.ninShort')}: ${addr.nin.trim()}</div>` : ''}
         <div class="address-summary-detail">${addr.street}</div>
         <div class="address-summary-detail">${addr.city}, ${addr.postalCode}</div>
         <div class="address-summary-detail">${addr.country}</div>
