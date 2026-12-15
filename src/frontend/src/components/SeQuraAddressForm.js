@@ -31,6 +31,10 @@ export class SeQuraAddressForm extends LitElement {
             <input type="email" .value="${addr.email}" @input="${(e) => this._updateField('email', e.target.value)}">
           </div>
           <div class="form-field">
+            <label>${this.i18n.t('address.nin')}</label>
+            <input type="text" .value="${addr.nin}" @input="${(e) => this._updateField('nin', e.target.value)}">
+          </div>
+          <div class="form-field">
             <label>${this.i18n.t('address.street')}</label>
             <input type="text" .value="${addr.street}" @input="${(e) => this._updateField('street', e.target.value)}">
           </div>

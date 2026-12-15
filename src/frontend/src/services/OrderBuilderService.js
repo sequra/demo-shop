@@ -83,6 +83,7 @@ export class OrderBuilderService {
           given_names: addr.firstName,
           surnames: addr.lastName,
           email: addr.email,
+          ...(addr.nin.trim() && { nin: addr.nin.trim() }),
           logged_in: false,
           language_code: this.getLanguageCode(i18n.currentLanguage),
           ip_number: '127.0.0.1',

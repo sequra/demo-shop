@@ -96,7 +96,7 @@ export class SeQuraCheckout extends LitElement {
         this.discountCode = '';
         this.discountAmount = 0;
         this.shippingAddress = {
-            firstName: '', lastName: '', email: '', street: '', city: '', postalCode: '', country: 'Spain'
+            firstName: '', lastName: '', email: '', nin: '', street: '', city: '', postalCode: '', country: 'Spain'
         };
         this.orderCompleted = false;
         this.orderPending = false;
